@@ -1,0 +1,91 @@
+# re:Invent 2026 — Keynotes, leadership & other talks (no session code)
+
+[← All tracks](../README.md)
+
+83 recorded sessions.
+
+| Code | Session | Level | Length | Video |
+|---|---|---|---|---|
+| — | A Context Gap, Not a Data Gap: Riot Games Rethinks Incident Learning | 300 – Advanced | 43 min | [▶ Watch](https://www.youtube.com/watch?v=OcUzCIjUh3w) |
+| — | A conversation with Amazon board members Jamie Gorelick and Edith Cooper | — | 32 min | [▶ Watch](https://www.youtube.com/watch?v=YeXyOw4F9h0) |
+| — | A conversation with CEO Matt Garman | — | 41 min | [▶ Watch](https://www.youtube.com/watch?v=62I7VJHCzkU) |
+| — | AI Governance: The Framework, The Pitfalls, The Playbook (sponsored by Vanta) | 200 – Intermediate | 17 min | [▶ Watch](https://www.youtube.com/watch?v=Ck7zGu0LLVI) |
+| — | AI SWE with Amazon Ergo - Secure, Migrate and Deploy Applications | 300 – Advanced | 55 min | [▶ Watch](https://www.youtube.com/watch?v=Dci5TQ7uj8Q) |
+| — | AI Transformation: Redesigning How Work Gets Done (sponsored by Lucid Software) | 200 – Intermediate | 17 min | [▶ Watch](https://www.youtube.com/watch?v=qmYL1OY699o) |
+| — | AI discipline: UCLA's data foundation and framework for saying no | 300 – Advanced | 56 min | [▶ Watch](https://www.youtube.com/watch?v=nHM9tQUzJDc) |
+| — | AT&T Expands Connectivity with AWS Interconnect and Amazon Leo | 300 – Advanced | 39 min | [▶ Watch](https://www.youtube.com/watch?v=DVWaFc7f-Z0) |
+| — | Accelerate analytics with GPUs at lower cost: Spark, DuckDB, and more | 300 – Advanced | 44 min | [▶ Watch](https://www.youtube.com/watch?v=5PY4Np8_Ii8) |
+| — | Accelerating AI with Data on AWS Marketplace | 200 – Intermediate | 41 min | [▶ Watch](https://www.youtube.com/watch?v=to01OEIzLms) |
+| — | Accelerating the Journey to Autonomous Operations with AI on AWS (sponsored by Genpact) | 200 – Intermediate | 51 min | [▶ Watch](https://www.youtube.com/watch?v=WsaznLj4YeE) |
+| — | Agentic advertising with privacy-enhanced data collaboration | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=pVfBnljQ7J4) |
+| — | Agents at Work, Humans in Control: Stopping the Action No Single Check Can See (sponsored by Cyera) | 300 – Advanced | 20 min | [▶ Watch](https://www.youtube.com/watch?v=LSSTTVUpm4M) |
+| — | Allianz: Building domain AI agents that scale across the enterprise | 300 – Advanced | 49 min | [▶ Watch](https://www.youtube.com/watch?v=EUyQFrBngnI) |
+| — | Anthropic's agent harness, now inside your AWS boundary | 300 – Advanced | 40 min | [▶ Watch](https://www.youtube.com/watch?v=mRujvuuUzT0) |
+| — | Aon: Turning raw exposure data into faster underwriting | 300 – Advanced | 20 min | [▶ Watch](https://www.youtube.com/watch?v=kg25UEAOswE) |
+| — | Autonomous Clinical Data Management: AI Agents Speeding Drug Development (sponsored by Cognizant) | 300 – Advanced | 53 min | [▶ Watch](https://www.youtube.com/watch?v=2C8mqVKmrWM) |
+| — | Beyond Search: Gilead's Multi-Agent AI That Reasons Like a Scientist (sponsored by Thoughtworks) | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=lskvMGal3Oc) |
+| — | Beyond Tool Sprawl: Scalable, Trusted Access to APIs, MCP, and Data (sponsored by Apollo GraphQL) | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=SAjb0FvI1Ic) |
+| — | Beyond the Build: Scaling and Governing AI Agents with Dataiku and Bedrock (sponsored by Dataiku) | 200 – Intermediate | 19 min | [▶ Watch](https://www.youtube.com/watch?v=nofZV5sO_V4) |
+| — | Build AI agents with Web Search | 300 – Advanced | 62 min | [▶ Watch](https://www.youtube.com/watch?v=bVUqFMRJR-A) |
+| — | Build and deploy rules for agents you can trust with AWS Greenlight | 300 – Advanced | 43 min | [▶ Watch](https://www.youtube.com/watch?v=97PRpfMeqoY) |
+| — | Building Proprietary Multi-Agent AI Workflows for Speed & Reliability (sponsored by Capital One) | 200 – Intermediate | 51 min | [▶ Watch](https://www.youtube.com/watch?v=FNAnOabs-xo) |
+| — | Building Worlds for Machines: VAMS and 3DGS for Autonomy | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=_KCyIiXCN3c) |
+| — | Building the future of agentic commerce with Amazon Bedrock AgentCore | 300 – Advanced | 52 min | [▶ Watch](https://www.youtube.com/watch?v=r-jvcCayHYU) |
+| — | Conquer Suricata: simplify rule writing on AWS Network Firewall | 300 – Advanced | 46 min | [▶ Watch](https://www.youtube.com/watch?v=tFhhlWsd2fo) |
+| — | DTCC: Rethinking mainframe modernization with spec-driven development | 300 – Advanced | 43 min | [▶ Watch](https://www.youtube.com/watch?v=UbuQ-Imk-0M) |
+| — | Deepgram cuts speech-to-text inference costs with AWS Trainium | 300 – Advanced | 12 min | [▶ Watch](https://www.youtube.com/watch?v=2eRFQnneYtc) |
+| — | DevEx 2026: The AI Era (sponsored by Atlassian) | 200 – Intermediate | 38 min | [▶ Watch](https://www.youtube.com/watch?v=UCo6jtTiFSU) |
+| — | From Cost to Compliance: Scaling Scalable GenAI with AWS AI | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=SXABWNZM8VE) |
+| — | Govern your whole agent fleet with AWS Agent Registry | 300 – Advanced | 44 min | [▶ Watch](https://www.youtube.com/watch?v=-pflqGQ0c1o) |
+| — | How Audi is Building an Adaptive Factory with Physical AI on AWS | 300 – Advanced | 52 min | [▶ Watch](https://www.youtube.com/watch?v=nYbk8_Kkz0g) |
+| — | How Bridgewater Associates uses agentic SDLC to accelerate change | 300 – Advanced | 40 min | [▶ Watch](https://www.youtube.com/watch?v=1LcSWDKUtU0) |
+| — | How Citizens Bank reimagined CX with Amazon Connect Customer & GenAI | 300 – Advanced | 62 min | [▶ Watch](https://www.youtube.com/watch?v=3xiSWZtrIgs) |
+| — | How Datadog optimizes cost per token for GenAI at scale | 300 – Advanced | 57 min | [▶ Watch](https://www.youtube.com/watch?v=UU0pj2FZoyI) |
+| — | How FINRA Explores Governed Agentic Al for Its Member Firms on AWS | 300 – Advanced | 42 min | [▶ Watch](https://www.youtube.com/watch?v=KKYQAPIh2l4) |
+| — | How Hyundai Is Transforming Customer and Vehicle Experiences on AWS | 300 – Advanced | 55 min | [▶ Watch](https://www.youtube.com/watch?v=tY0Y38h3kOA) |
+| — | How In-Context Learning Delivers Interpretable AI at 90% Lower Cost (sponsored by Sphinx AI) | 300 – Advanced | 20 min | [▶ Watch](https://www.youtube.com/watch?v=618swp1vLu0) |
+| — | How Jabil AI agents power a 1M-part weekly manufacturing supply chain | 300 – Advanced | 58 min | [▶ Watch](https://www.youtube.com/watch?v=6kNhk9kKOb8) |
+| — | How Jack in the Box delivers personalized store reporting at scale | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=fE1ffbEfSJk) |
+| — | How Paytm powers millions of customer journeys with AI agents on AWS | 300 – Advanced | 50 min | [▶ Watch](https://www.youtube.com/watch?v=bWbUFbAdy5U) |
+| — | How Philips accelerated sales quoting with Agentic AI (sponsored by EPAM) | 200 – Intermediate | 47 min | [▶ Watch](https://www.youtube.com/watch?v=Ol7v_elsfDU) |
+| — | How Ramp tracks and governs AI spend down to the team, model, and API key | 300 – Advanced | 46 min | [▶ Watch](https://www.youtube.com/watch?v=3FjgevhcyAk) |
+| — | How Santander governs hundreds of AI agents in production on Amazon Bedrock | 300 – Advanced | 56 min | [▶ Watch](https://www.youtube.com/watch?v=LSblGP3_ImI) |
+| — | How Stripe built an enterprise agent platform on Amazon Bedrock AgentCore | 300 – Advanced | 58 min | [▶ Watch](https://www.youtube.com/watch?v=A8AL5NI6fx0) |
+| — | How TeleTracking runs AWS at a 30:1 ratio with Grafana Cloud AI (sponsored by Grafana Labs) | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=WhoKpUe5gJc) |
+| — | How WBD Became the First Media Company to Go Agentic Across AdTech | 300 – Advanced | 38 min | [▶ Watch](https://www.youtube.com/watch?v=wY45R3TTS8E) |
+| — | How Wisconsin DOR cut suspended tax returns with AWS Quick | 300 – Advanced | 57 min | [▶ Watch](https://www.youtube.com/watch?v=DZfROeOb0QY) |
+| — | How leading AI builders push the frontier with AWS Trainium | 200 – Intermediate | 58 min | [▶ Watch](https://www.youtube.com/watch?v=qIOHiZkLQYw) |
+| — | Inside the up to $50B SI and HPC investment in AWS Government Regions | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=TVp9Q_ZA7mE) |
+| — | Instant Fan Gratification: AI-Powered Media Ops for Austin City Limits Music Festival | 300 – Advanced | 54 min | [▶ Watch](https://www.youtube.com/watch?v=UWLtKr0swUA) |
+| — | Introducing Amazon Ergo | 200 – Intermediate | 45 min | [▶ Watch](https://www.youtube.com/watch?v=3dGD0k2ktRI) |
+| — | Koa: Nemotron-Powered CRM Reasoning Inside Salesforce’s AWS Trust Boundary (sponsored by NVIDIA) | 300 – Advanced | 53 min | [▶ Watch](https://www.youtube.com/watch?v=4DTbk2ApqBU) |
+| — | LSEG: Scaling multi-agent AI with assurance on Amazon Bedrock | 300 – Advanced | 55 min | [▶ Watch](https://www.youtube.com/watch?v=8bpIlTdKZxg) |
+| — | NatWest: Embedding AI agents into the software delivery lifecycle | 300 – Advanced | 45 min | [▶ Watch](https://www.youtube.com/watch?v=1hU1wsuxkhw) |
+| — | New Industry Packages for AWS Quick: AI That Understands Your Industry | 300 – Advanced | 52 min | [▶ Watch](https://www.youtube.com/watch?v=V-YQvYLKTxw) |
+| — | Northwestern Mutual: Reinventing policy servicing with agentic AI | 300 – Advanced | 36 min | [▶ Watch](https://www.youtube.com/watch?v=wNePwwpI4pg) |
+| — | Optimize agentic AI costs with EC2 Capacity Blocks and Spot Instances | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=RJCy8JngWig) |
+| — | Optimizing agentic AI: Vanguard's production deployment journey | 300 – Advanced | 60 min | [▶ Watch](https://www.youtube.com/watch?v=SMt6ZP80Xt4) |
+| — | Physical AI on the Move: How Torc Robotics Trains and Scales Autonomous Trucks on AWS | 300 – Advanced | 54 min | [▶ Watch](https://www.youtube.com/watch?v=NJnXvbTnUnM) |
+| — | Robinhood: Scaling in-app agentic trading to every investor on AWS | 300 – Advanced | 37 min | [▶ Watch](https://www.youtube.com/watch?v=B4JdN9BFXws) |
+| — | Run next-generation AI on Amazon EC2 P7 Vera Rubin UltraServers | 200 – Intermediate | 52 min | [▶ Watch](https://www.youtube.com/watch?v=_E5P1yWJymA) |
+| — | Securing AI and Autonomous Agents: Protecting the Lifecycle on Any Platform (sponsored by Fortinet) | 200 – Intermediate | 58 min | [▶ Watch](https://www.youtube.com/watch?v=DzfLHo4J2DY) |
+| — | See where every AI dollar goes on Amazon Bedrock | 300 – Advanced | 54 min | [▶ Watch](https://www.youtube.com/watch?v=frpIvD85oh0) |
+| — | State Street: AI agents that write, deploy, and govern at scale | 300 – Advanced | 21 min | [▶ Watch](https://www.youtube.com/watch?v=5sBM8PlLDr0) |
+| — | Stateful Guardrails: Protect What Your Agent Does, Not Says | 300 – Advanced | 24 min | [▶ Watch](https://www.youtube.com/watch?v=Ud6_GfGQG9w) |
+| — | TP ICAP: Driving revenue through faster decisions with agentic AI | 300 – Advanced | 52 min | [▶ Watch](https://www.youtube.com/watch?v=CI3Q4l1VpsE) |
+| — | Tackling a $30M fraud crisis with ML: California Community Colleges | 300 – Advanced | 43 min | [▶ Watch](https://www.youtube.com/watch?v=NXCbASGxO-M) |
+| — | Take Control of AI Governance with Bedrock Gateway and Smart Routing | 200 – Intermediate | 40 min | [▶ Watch](https://www.youtube.com/watch?v=plNa2Kf1v0Y) |
+| — | Tapestry, Grupo Boticario & Nestle Purina on agentic commerce | 300 – Advanced | 47 min | [▶ Watch](https://www.youtube.com/watch?v=s_Hnd9lX5Tk) |
+| — | The Trade Desk's Cloud Journey: AI-Assisted Optimization to AI Agents | 300 – Advanced | 57 min | [▶ Watch](https://www.youtube.com/watch?v=fQu-iGd6AXA) |
+| — | Trust in Depth: Giving agents more freedom without losing control | 200 – Intermediate | 50 min | [▶ Watch](https://www.youtube.com/watch?v=3GHUglL-Wcg) |
+| — | Visa: Building autonomous defense for payments security in the agentic AI era | 300 – Advanced | 48 min | [▶ Watch](https://www.youtube.com/watch?v=U-u1nGpLzyY) |
+| — | Warehouse Alchemy: How Eni's AI agents cut days of sourcing to minutes | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=UWLbdQcvwdk) |
+| — | What's next in SageMaker AI, how to make data your AI differentiator | 300 – Advanced | 51 min | [▶ Watch](https://www.youtube.com/watch?v=xZTD_t3Qtug) |
+| — | What’s new: SageMaker HyperPod & Multiverse Computing insights | 300 – Advanced | 56 min | [▶ Watch](https://www.youtube.com/watch?v=RkZq38O2L_8) |
+| — | When Agents Go Rogue: Runtime AIDR and MCP Response Workflows on AWS (sponsored by Wiz) | 300 – Advanced | 60 min | [▶ Watch](https://www.youtube.com/watch?v=cgG_UVsjRgk) |
+| — | Who's Your Security MVP? Here's How AI Ranks Them (sponsored by Trellix) | 200 – Intermediate | 14 min | [▶ Watch](https://www.youtube.com/watch?v=70sN7vTexvw) |
+| — | World Models & Physical AI: The next frontier in intelligent systems | 200 – Intermediate | 46 min | [▶ Watch](https://www.youtube.com/watch?v=ou0Za2gsQqc) |
+| — | Yasp uses agentic orchestration to speed up inference on AWS Trainium | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=BL9hsd6bWPA) |
+| — | Yotta Labs speeds up image and video diffusion models on AWS Trainium | 300 – Advanced | 16 min | [▶ Watch](https://www.youtube.com/watch?v=h5ihVcGonQI) |
+| — | Your Agent Has an Upstream Dependency You Can't See (sponsored by Brave) | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=RTo9LsaDvyI) |
+| — | Your data, optimized models, lower costs: Turn business knowledge into AI you control | 200 – Intermediate | 59 min | [▶ Watch](https://www.youtube.com/watch?v=XEg1LHTuvqk) |

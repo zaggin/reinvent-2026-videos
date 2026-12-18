@@ -1,0 +1,97 @@
+# re:Invent 2026 — Security, Identity & Compliance (SEC)
+
+[← All tracks](../README.md)
+
+89 recorded sessions.
+
+| Code | Session | Level | Length | Video |
+|---|---|---|---|---|
+| SEC002 | The Old Security Playbook Is Dead | — | 61 min | [▶ Watch](https://www.youtube.com/watch?v=KHksobk_M2w) |
+| SEC003 | Your new playbook: Operationalizing security in a world of AI | — | 56 min | [▶ Watch](https://www.youtube.com/watch?v=hn6oM_b_KD4) |
+| SEC101 | 15 Minutes Is Too Late: Stop AWS Intrusions with CrowdStrike's SOC Agent (sponsored by CrowdStrike) | 100 – Foundational | 27 min | [▶ Watch](https://www.youtube.com/watch?v=M3ex8C47s3Q) |
+| SEC102 | Datacenter to Cloud: Safety, Security, & Trust for AI Agents & Models (sponsored by Red Hat) | 100 – Foundational | 60 min | [▶ Watch](https://www.youtube.com/watch?v=XoGXsvV7OMs) |
+| SEC103 | Expert Defense Within Reach: Agentic SecOps with Splunk and AWS (sponsored by Splunk by Cisco) | 100 – Foundational | 52 min | [▶ Watch](https://www.youtube.com/watch?v=DRBbAEETyEQ) |
+| SEC104 | Armis from ServiceNow:  See Everything, Know What Matters: Powered by AWS (sponsored by ServiceNow) | 100 – Foundational | 47 min | [▶ Watch](https://www.youtube.com/watch?v=KFRF1locPWs) |
+| SEC105 | Shrinking the Blast Radius: Breach Containment in AWS (sponsored by Illumio) | 100 – Foundational | 18 min | [▶ Watch](https://www.youtube.com/watch?v=CoBFfFI6BcU) |
+| SEC106 | AI Under Fire: How to Stop AI-Powered Attacks and Secure AI Coding (sponsored by Palo Alto Networks) | 100 – Foundational | 19 min | [▶ Watch](https://www.youtube.com/watch?v=XwzgMjQrHJQ) |
+| SEC107 | Program the Physical World: AI Apps on Ring (sponsored by Ring LLC) | 100 – Foundational | 14 min | [▶ Watch](https://www.youtube.com/watch?v=GE7ICPS4vM8) |
+| SEC202 | Track cross-domain attack vectors with AWS Security Hub extended | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=8grk-cRNsGE) |
+| SEC203 | Multi-cloud security with AWS security services | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=XIRQ3s66iwI) |
+| SEC204 | Post-quantum readiness at scale with AWS and DXC Technology | 200 – Intermediate | 56 min | [▶ Watch](https://www.youtube.com/watch?v=AAWK9hHLnGo) |
+| SEC206 | Digital sovereignty: Verifiable controls, greater choice, & innovation | 200 – Intermediate | 53 min | [▶ Watch](https://www.youtube.com/watch?v=y7zM9FxI8NM) |
+| SEC207 | Balancing trust and agility: payment cryptography in the cloud with Capital One | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=wnBgK_tpebk) |
+| SEC208 | How to improve your security and governance maturity and prove it to your auditor | 200 – Intermediate | 19 min | [▶ Watch](https://www.youtube.com/watch?v=tMcPoO7iCRk) |
+| SEC210 | Intent-Based Access Control for AI Agents that Actually Do Things (sponsored by WorkOS) | 200 – Intermediate | 31 min | [▶ Watch](https://www.youtube.com/watch?v=lJfKQdkAEPY) |
+| SEC211 | Shipping AI at Full Velocity: Securing the Agentic Pipeline from IDE to Runtime (sponsored by Wiz) | 200 – Intermediate | 59 min | [▶ Watch](https://www.youtube.com/watch?v=h7RGposT3Vo) |
+| SEC212 | Detection in the Agent Era, and the Metrics That Matter (sponsored by Datadog) | 200 – Intermediate | 35 min | [▶ Watch](https://www.youtube.com/watch?v=S0EerjVy6y8) |
+| SEC213 | Agents can delete your data lake. Can you recover it? (sponsored by Rubrik) | 200 – Intermediate | 44 min | [▶ Watch](https://www.youtube.com/watch?v=wJdEFVzPU2w) |
+| SEC214 | Outpace AI attacks: Auto-recover AWS apps at machine speed with Rubrik. (sponsored by Rubrik) | 200 – Intermediate | 58 min | [▶ Watch](https://www.youtube.com/watch?v=n9f0ytqK7XY) |
+| SEC215 | Reinvent cloud security with runtime and AI (sponsored by Upwind) | 200 – Intermediate | 28 min | [▶ Watch](https://www.youtube.com/watch?v=raM9lxU1xJs) |
+| SEC216 | Go Hack Yourself. With AI. (sponsored by Horizon3.ai) | 200 – Intermediate | 31 min | [▶ Watch](https://www.youtube.com/watch?v=WG4D-V7R22g) |
+| SEC217 | Building Trust into Agentic AI on AWS in the Age of Autonomous Agents (sponsored by Check Point) | 200 – Intermediate | 53 min | [▶ Watch](https://www.youtube.com/watch?v=lC0TLOrArLk) |
+| SEC218 | Extend AWS WAF to the APIs your AI agents call (sponsored by Wallarm) | 200 – Intermediate | 47 min | [▶ Watch](https://www.youtube.com/watch?v=CNOrN6azmxU) |
+| SEC219 | Agentic AI meets critical infrastructure at UGI (sponsored by IBM) | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=8GX2mawWSpc) |
+| SEC220 | Securing agents with AWS and 1Password (sponsored by 1Password) | 200 – Intermediate | 13 min | [▶ Watch](https://www.youtube.com/watch?v=SRS50_rx1Ig) |
+| SEC221 | Get Mythos-ready: Continuous Offensive Security (sponsored by Terra) | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=3qT7uOBlM_I) |
+| SEC223 | From Confirmed Exploit to AWS WAF Rule in Minutes (sponsored by Terra) | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=muGEni-nHlY) |
+| SEC224 | Continuous Attack Chains Across Every Surface (sponsored by Terra) | 200 – Intermediate | 15 min | [▶ Watch](https://www.youtube.com/watch?v=P2n-wB5KV8Q) |
+| SEC225 | Shrink zero-day exposure time: Lessons in AI-driven defense (sponsored by TrendAI™) | 200 – Intermediate | 45 min | [▶ Watch](https://www.youtube.com/watch?v=iv9teMTWbjE) |
+| SEC226 | One Control to Rule Them All: Guardrail Automation for Every Identity (sponsored by Sonrai Security) | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=I0-Rt2N_AHo) |
+| SEC227 | Smoking on Airplanes: Rethinking How Enterprises Trust Software (sponsored by Glow) | 200 – Intermediate | 16 min | [▶ Watch](https://www.youtube.com/watch?v=IlKas-acsT0) |
+| SEC228 | SAST Is Dead: Program Analysis for AI Agents (sponsored by Semgrep) | 200 – Intermediate | 17 min | [▶ Watch](https://www.youtube.com/watch?v=DYa3X0o0NQY) |
+| SEC229 | From Signals to Action for SDG&E & SoCalGas: AI-Powered Cybersecurity on AWS (sponsored by Accenture | 200 – Intermediate | 13 min | [▶ Watch](https://www.youtube.com/watch?v=QEjdvN5tXyQ) |
+| SEC230 | Regulation to Innovation: A Global Enterprise Guide to Digital Sovereignty (sponsored by Accenture) | 200 – Intermediate | 16 min | [▶ Watch](https://www.youtube.com/watch?v=Gvkyyb8s7Qc) |
+| SEC231 | Who’s Pulling the Strings? Securing GitHub from Rogue AI Agents (sponsored by Zscaler) | 200 – Intermediate | 48 min | [▶ Watch](https://www.youtube.com/watch?v=A1jSpGMJhY0) |
+| SEC232 | Build Secure AI Agents on AWS: XAA, Bedrock AgentCore and the AI Blueprint (sponsored by Okta) | 200 – Intermediate | 56 min | [▶ Watch](https://www.youtube.com/watch?v=fQgJR3Yg1zs) |
+| SEC233 | Ghost agents: Governing ephemeral AI & machine access in real-time (sponsored by SailPoint) | 200 – Intermediate | 14 min | [▶ Watch](https://www.youtube.com/watch?v=JeJqoRwyoxc) |
+| SEC234 | EU operational autonomy in action: AWS European Sovereign Cloud | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=2inrTeAzybM) |
+| SEC237 | Secure by design: the AWS foundation for your AI applications | 200 – Intermediate | 51 min | [▶ Watch](https://www.youtube.com/watch?v=d926m1z8Lvo) |
+| SEC285 | Automate and Scale Cloud Operations with Purpose-Built AI Agents (sponsored by Datadog) | 200 – Intermediate | 20 min | [▶ Watch](https://www.youtube.com/watch?v=1rRxvU349f0) |
+| SEC295 | Enterprise-managed authorization: Reducing OAuth friction with ID-JAG | 200 – Intermediate | 19 min | [▶ Watch](https://www.youtube.com/watch?v=biTAMRhE6MQ) |
+| SEC299 | New capabilities for agent identity and reaching beyond AWS | 200 – Intermediate | 22 min | [▶ Watch](https://www.youtube.com/watch?v=Infa_Q-8FnE) |
+| SEC302 | Governance foundations for AI workloads that grow into autonomous agents | 300 – Advanced | 60 min | [▶ Watch](https://www.youtube.com/watch?v=uISjUrXWXQU) |
+| SEC303 | Network security innovations for agentic workloads | 300 – Advanced | 56 min | [▶ Watch](https://www.youtube.com/watch?v=7MgWK_vBvJ8) |
+| SEC307 | How Infor strengthened security operations with AWS Security Hub | 300 – Advanced | 46 min | [▶ Watch](https://www.youtube.com/watch?v=tPLR7YVH2so) |
+| SEC310 | Building production-ready agents securely: lessons from AWS at scale | 300 – Advanced | 57 min | [▶ Watch](https://www.youtube.com/watch?v=F5VK5_qCi2I) |
+| SEC326 | What's New In Application Security: Securing Applications At Machine Speed | 300 – Advanced | 52 min | [▶ Watch](https://www.youtube.com/watch?v=TFbQas2jad4) |
+| SEC329 | Security leverage at AI velocity: the operating model shift | 300 – Advanced | 55 min | [▶ Watch](https://www.youtube.com/watch?v=3fLoCBW7N5Q) |
+| SEC331 | Managing software vulnerabilities in the agentic world | 300 – Advanced | 48 min | [▶ Watch](https://www.youtube.com/watch?v=VCyrTLG6OQA) |
+| SEC333 | One query across every signal: centralized security investigations at scale | 300 – Advanced | 52 min | [▶ Watch](https://www.youtube.com/watch?v=qG-9SrGRvSE) |
+| SEC338 | Automated forensics at scale with generative AI | 300 – Advanced | 53 min | [▶ Watch](https://www.youtube.com/watch?v=0mq9LVhZEkk) |
+| SEC340 | Good fences make good neighbors: a network perimeter approach to data perimeters | 300 – Advanced | 20 min | [▶ Watch](https://www.youtube.com/watch?v=yMUluGzpIt4) |
+| SEC342 | When security, speed, and trust all matter: Lessons from Project Glasswing | 300 – Advanced | 60 min | [▶ Watch](https://www.youtube.com/watch?v=BJAuNtFZTWo) |
+| SEC347 | Agentic AI for Security: How AWS CIRT reduced triage time to minutes | 300 – Advanced | 16 min | [▶ Watch](https://www.youtube.com/watch?v=6KOSOB-a6gQ) |
+| SEC351 | Centralized governance for multicloud environments | 300 – Advanced | 59 min | [▶ Watch](https://www.youtube.com/watch?v=mOZTXNLFtes) |
+| SEC355 | A day in the life of a SPIFFE SVID | 300 – Advanced | 18 min | [▶ Watch](https://www.youtube.com/watch?v=L5P4aqs6RLo) |
+| SEC358 | Proving your defenses work: validating GuardDuty runtime detection | 300 – Advanced | 46 min | [▶ Watch](https://www.youtube.com/watch?v=9F2plROKUss) |
+| SEC359 | From static to dynamic - modernizing bidirectional federation | 300 – Advanced | 54 min | [▶ Watch](https://www.youtube.com/watch?v=IGXbBVQJOnQ) |
+| SEC360 | Innovation in identity security: how we protect the cloud & help you do it too | 300 – Advanced | 58 min | [▶ Watch](https://www.youtube.com/watch?v=o7n9tR7lxoQ) |
+| SEC363 | Stop threats at DNS: what's new in Route 53 DNS Firewall | 300 – Advanced | 53 min | [▶ Watch](https://www.youtube.com/watch?v=6xaaAonPYnc) |
+| SEC364 | Securing software and AI supply chains with Network Firewall at Coupang | 300 – Advanced | 60 min | [▶ Watch](https://www.youtube.com/watch?v=N22qT-aULaE) |
+| SEC365 | Control what goes out: egress security for AI workloads | 300 – Advanced | 56 min | [▶ Watch](https://www.youtube.com/watch?v=Yx_A8LPp3tg) |
+| SEC372 | Governing Hundreds of Accounts in Minutes: Agentic AI Meets Landing Zone Operations | 300 – Advanced | 47 min | [▶ Watch](https://www.youtube.com/watch?v=8sWND8n4OAc) |
+| SEC373 | AWS and Nu: Building scalable architecture using IAM Account access manager | 300 – Advanced | 39 min | [▶ Watch](https://www.youtube.com/watch?v=zaN18gqgkm0) |
+| SEC374 | How Moeve turned natural language into enforced governance controls | 300 – Advanced | 44 min | [▶ Watch](https://www.youtube.com/watch?v=nxMVa4fQtsg) |
+| SEC377 | Protect EKS and ECS workloads without chasing pod IPs | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=C-VjzA46C8M) |
+| SEC379 | From containers to containment: trust the boundary, not the agent (sponsored by Docker) | 300 – Advanced | 22 min | [▶ Watch](https://www.youtube.com/watch?v=zp9lMBUEyyM) |
+| SEC380 | Threat research: how attackers use AI to persist and how to evict them (sponsored by TrendAI™) | 300 – Advanced | 35 min | [▶ Watch](https://www.youtube.com/watch?v=zzmKki50qHc) |
+| SEC382 | Mitigating prompt injection with structured outputs in Amazon Bedrock | 300 – Advanced | 36 min | [▶ Watch](https://www.youtube.com/watch?v=jz_99PUTwPU) |
+| SEC383 | Network policy across hundreds of accounts with AWS Network Security Manager | 300 – Advanced | 38 min | [▶ Watch](https://www.youtube.com/watch?v=kzcqBrxCW6Q) |
+| SEC387 | How to use AI to develop and deploy controls from your internal policies | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=cmNROlV0SbE) |
+| SEC388 | How to solve for multicloud identity lifecycle management | 300 – Advanced | 39 min | [▶ Watch](https://www.youtube.com/watch?v=H_p2AjSkZjI) |
+| SEC389 | Secure Coding Agents for Regulated Industries with Bedrock AgentCore (sponsored by Act Security) | 300 – Advanced | 17 min | [▶ Watch](https://www.youtube.com/watch?v=E5eLz9-NlvE) |
+| SEC390 | From finding to fix: inside AI-driven code vulnerability remediation | 300 – Advanced | 55 min | [▶ Watch](https://www.youtube.com/watch?v=SS3kBNQCrxw) |
+| SEC392 | Your Agent Is in Production. Can You Explain What It Did? (sponsored by Datadog) | 300 – Advanced | 20 min | [▶ Watch](https://www.youtube.com/watch?v=nHTMb8Dt0mo) |
+| SEC393 | How Badger Meter unified customer identity with Amazon Cognito | 300 – Advanced | 49 min | [▶ Watch](https://www.youtube.com/watch?v=sszHKctbuGo) |
+| SEC394 | AWS IAM for agents: Introducing agent and workload identity | 300 – Advanced | 46 min | [▶ Watch](https://www.youtube.com/watch?v=a3sb33_5SO8) |
+| SEC396 | Autonomous detection, investigation, and response at machine speed | 300 – Advanced | 41 min | [▶ Watch](https://www.youtube.com/watch?v=B9RKdFf1bxE) |
+| SEC397 | Close your API security gap with AWS WAF and API discovery | 300 – Advanced | 41 min | [▶ Watch](https://www.youtube.com/watch?v=eTicinhBot8) |
+| SEC398 | AWS Continuum for agent security: find agents across your clouds | 300 – Advanced | 34 min | [▶ Watch](https://www.youtube.com/watch?v=mGLgMZHEiss) |
+| SEC421 | Visualizing agent identity privileges to monitor multi-agent behavior | 400 – Expert | 42 min | [▶ Watch](https://www.youtube.com/watch?v=iCCcE7lzxLU) |
+| SEC422 | Architect resilient, multi-region workforce access on AWS | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=epzti2y1kVA) |
+| SEC425 | From proofs to production: Neurosymbolic AI and provable security | 400 – Expert | 47 min | [▶ Watch](https://www.youtube.com/watch?v=BHxlpZO3qBI) |
+| SEC427 | Threat modeling the agentic SDLC: from user story to deployment | 400 – Expert | 64 min | [▶ Watch](https://www.youtube.com/watch?v=6al4PzrkoCk) |
+| SEC432 | Secure your CI to operate at machine speed (sponsored by Chainguard) | 400 – Expert | 20 min | [▶ Watch](https://www.youtube.com/watch?v=pDgS1rNmgsI) |
+| SEC433 | Deploy, customize, govern: AWS WAF with Network Security Manager and CDK | 400 – Expert | 48 min | [▶ Watch](https://www.youtube.com/watch?v=GE9U8l48FB4) |
+| SEC434 | Leverage the power of MCP servers for resource inventory and compliance | 400 – Expert | 33 min | [▶ Watch](https://www.youtube.com/watch?v=FiI4pJ43KwM) |
+| SEC501 | Next-gen threat detection: GuardDuty advanced security capabilities | 500 – Distinguished | 36 min | [▶ Watch](https://www.youtube.com/watch?v=OJh5UYolGPM) |

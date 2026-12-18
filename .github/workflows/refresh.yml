@@ -1,0 +1,34 @@
+name: Refresh video list
+
+on:
+  schedule:
+    - cron: "17 13 * * *"   # daily, 13:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch videos from YouTube Data API
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: python3 scripts/fetch_videos.py
+      - name: Rebuild CSV, track pages and search page
+        run: python3 scripts/build.py
+      - name: Commit if anything changed
+        run: |
+          git add -A
+          if git diff --cached --quiet -- data/videos.json; then
+            echo "No new videos"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh video list ($(python3 -c 'import json;print(len(json.load(open("data/videos.json"))))') recordings)"
+          git push
