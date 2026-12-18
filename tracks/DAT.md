@@ -4,41 +4,41 @@
 
 36 recorded sessions.
 
-| Code | Session | Level | Length | Video |
-|---|---|---|---|---|
-| DAT101 | Oracle AI Database@AWS: Multicloud Customer Success and Learnings (sponsored by Oracle) | 100 – Foundational | 34 min | [▶ Watch](https://www.youtube.com/watch?v=_vhq2-SVKvI) |
-| DAT201 | Escaping IIoT Pilot Purgatory: Why Your Database Breaks at Scale (sponsored by Tiger Data) | 200 – Intermediate | 21 min | [▶ Watch](https://www.youtube.com/watch?v=PJra987dRJ8) |
-| DAT202 | Building a live context layer at Crane Worldwide Logistics (sponsored by Materialize) | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=_RO5qDcCq4s) |
-| DAT203 | Engineering Better Context for AI Agents That Work and Learn Together (sponsored by YugabyteDB) | 200 – Intermediate | 19 min | [▶ Watch](https://www.youtube.com/watch?v=KaeP5w4nYcc) |
-| DAT204 | Edelbyte: The data platform for curious humans and tireless agents (sponsored by Edelbyte) | 200 – Intermediate | 51 min | [▶ Watch](https://www.youtube.com/watch?v=HeD1pe6cXXs) |
-| DAT315 | Scaling ElastiCache globally: 500+ clusters & 1.3 trillion ops/day | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=GfAKAmFNgUo) |
-| DAT316 | Agents on call: Autonomous DB ops on Amazon Aurora with Expedia Group | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=rOXpk-Uuovo) |
-| DAT317 | A practitioner’s guide to data for agentic AI | 300 – Advanced | 49 min | [▶ Watch](https://www.youtube.com/watch?v=QdfbPmoG4ws) |
-| DAT318 | 10x Faster Vector Indexes: GPU Acceleration in Amazon OpenSearch with cuVS (sponsored by NVIDIA) | 300 – Advanced | 49 min | [▶ Watch](https://www.youtube.com/watch?v=qg0IxXLSYCc) |
-| DAT321 | SQL Server to Amazon RDS: lessons from Xero's 900 database migration | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=BoHZHfKvyPg) |
-| DAT401 | Amazon Aurora HA and DR design patterns for global resilience | 400 – Expert | 49 min | [▶ Watch](https://www.youtube.com/watch?v=TXWqvuJzC-c) |
-| DAT403 | Amazon Aurora DSQL: A developer's perspective | 400 – Expert | 39 min | [▶ Watch](https://www.youtube.com/watch?v=Gg4fsHg77ZY) |
-| DAT404 | AI agents for PostgreSQL replication and partitioning | 400 – Expert | 62 min | [▶ Watch](https://www.youtube.com/watch?v=EkqUWl2JrHQ) |
-| DAT405 | Deep dive into Amazon Aurora DSQL and its architecture | 400 – Expert | 43 min | [▶ Watch](https://www.youtube.com/watch?v=HB7_G-txM8c) |
-| DAT409 | Building globally distributed applications with DynamoDB global tables | 400 – Expert | 56 min | [▶ Watch](https://www.youtube.com/watch?v=odjAzZro2QQ) |
-| DAT412 | Migrate to Amazon DynamoDB with AI-powered schema design | 400 – Expert | 48 min | [▶ Watch](https://www.youtube.com/watch?v=R9Z0weoP4OU) |
-| DAT414 | An insider’s look into architecture choices for Amazon DynamoDB | 400 – Expert | 55 min | [▶ Watch](https://www.youtube.com/watch?v=7pwdytgGxN4) |
-| DAT418 | Advanced data modeling with Amazon DynamoDB | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=iTlZkbxq7FU) |
-| DAT419 | Dive deep into Amazon DynamoDB | 400 – Expert | 59 min | [▶ Watch](https://www.youtube.com/watch?v=YncY3OkGPv8) |
-| DAT421 | Reduce LLM inference cost with Amazon ElastiCache for Valkey | 400 – Expert | 46 min | [▶ Watch](https://www.youtube.com/watch?v=uWkcIz2JTuE) |
-| DAT423 | Optimize AI workloads with Amazon ElastiCache Serverless | 400 – Expert | 44 min | [▶ Watch](https://www.youtube.com/watch?v=5j6-d07nBjg) |
-| DAT424 | Advanced data modeling for Amazon ElastiCache | 400 – Expert | 51 min | [▶ Watch](https://www.youtube.com/watch?v=kPMIG4vH82k) |
-| DAT425 | Deep dive into Amazon Aurora and its innovations | 400 – Expert | 57 min | [▶ Watch](https://www.youtube.com/watch?v=OPBrzB30im0) |
-| DAT427 | Better, faster, cheaper: How Valkey is revolutionizing caching | 400 – Expert | 43 min | [▶ Watch](https://www.youtube.com/watch?v=jxmN7MwsPXY) |
-| DAT436 | Code real-time multi-agent AI systems with Amazon ElastiCache | 400 – Expert | 57 min | [▶ Watch](https://www.youtube.com/watch?v=LPH7_TWBK54) |
-| DAT439 | Deep dive into Amazon DocumentDB and its innovations | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=jcEpEahg4gY) |
-| DAT440 | Red teaming Aurora and gen AI: offense, defense, response | 400 – Expert | 44 min | [▶ Watch](https://www.youtube.com/watch?v=EZu4PluwKaA) |
-| DAT441 | DynamoDB: the database designed for trillion-scale vector search | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=tC-V_edgPu0) |
-| DAT446 | Global transactions in Amazon Aurora DSQL | 400 – Expert | 56 min | [▶ Watch](https://www.youtube.com/watch?v=miCuzKluJqE) |
-| DAT447 | Build an agentic context layer with ontologies on Amazon Neptune | 400 – Expert | 58 min | [▶ Watch](https://www.youtube.com/watch?v=M49lMYR-mjk) |
-| DAT448 | Amazon DynamoDB: How to build a foundational service | 400 – Expert | 55 min | [▶ Watch](https://www.youtube.com/watch?v=P5S9EPgzy94) |
-| DAT449 | Build explainable agents with ontologies in Neptune & AWS Context | 400 – Expert | 38 min | [▶ Watch](https://www.youtube.com/watch?v=-dD-9kXs2dk) |
-| DAT450 | Amazon Aurora architecture patterns for open table format analytics | 400 – Expert | 53 min | [▶ Watch](https://www.youtube.com/watch?v=S5FuCYcf3XI) |
-| DAT451 | Netflix on Aurora PostgreSQL: Operating 40TB+ after fleet migration | 400 – Expert | 50 min | [▶ Watch](https://www.youtube.com/watch?v=DnZq5LOL780) |
-| DAT452 | Shard, scale & consistency with database cluster groups for Aurora | 400 – Expert | 44 min | [▶ Watch](https://www.youtube.com/watch?v=EH7wx-9Wdmc) |
-| DAT453 | Flexibility redefined with Aurora PostgreSQL using data groups | 400 – Expert | 53 min | [▶ Watch](https://www.youtube.com/watch?v=r5OuZagqY_I) |
+| Code | Session | Type | Level | Length | Video |
+|---|---|---|---|---|---|
+| DAT101 | **Oracle AI Database@AWS: Multicloud Customer Success and Learnings (sponsored by Oracle)**<br>Customer case studies running Oracle databases on Oracle Database@AWS. | Breakout session | 100 – Foundational | 34 min | [▶ Watch](https://www.youtube.com/watch?v=_vhq2-SVKvI) |
+| DAT201 | **Escaping IIoT Pilot Purgatory: Why Your Database Breaks at Scale (sponsored by Tiger Data)**<br>Tiger Data on why industrial IoT databases that worked in pilot break at production scale. | Lightning talk | 200 – Intermediate | 21 min | [▶ Watch](https://www.youtube.com/watch?v=PJra987dRJ8) |
+| DAT202 | **Building a live context layer at Crane Worldwide Logistics (sponsored by Materialize)**<br>Crane Worldwide Logistics built a live context graph with Materialize for agents and apps. | Lightning talk | 200 – Intermediate | 18 min | [▶ Watch](https://www.youtube.com/watch?v=_RO5qDcCq4s) |
+| DAT203 | **Engineering Better Context for AI Agents That Work and Learn Together (sponsored by YugabyteDB)**<br>YugabyteDB introduces Meko, a shared context layer for AI agents. | Lightning talk | 200 – Intermediate | 19 min | [▶ Watch](https://www.youtube.com/watch?v=KaeP5w4nYcc) |
+| DAT204 | **Edelbyte: The data platform for curious humans and tireless agents (sponsored by Edelbyte)**<br>Edelbyte's data platform built for the query load agents generate. | Breakout session | 200 – Intermediate | 51 min | [▶ Watch](https://www.youtube.com/watch?v=HeD1pe6cXXs) |
+| DAT315 | **Scaling ElastiCache globally: 500+ clusters & 1.3 trillion ops/day**<br>inDrive scaled from one on-prem Redis cluster to 500+ ElastiCache clusters globally. | Lightning talk | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=GfAKAmFNgUo) |
+| DAT316 | **Agents on call: Autonomous DB ops on Amazon Aurora with Expedia Group**<br>Expedia Group and AWS built autonomous database-operations agents for Aurora. | Lightning talk | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=rOXpk-Uuovo) |
+| DAT317 | **A practitioner’s guide to data for agentic AI**<br>Practical guide to preparing and serving your data to agents with MCP and RAG. | Breakout session | 300 – Advanced | 49 min | [▶ Watch](https://www.youtube.com/watch?v=QdfbPmoG4ws) |
+| DAT318 | **10x Faster Vector Indexes: GPU Acceleration in Amazon OpenSearch with cuVS (sponsored by NVIDIA)**<br>GPU-accelerated vector index builds in OpenSearch Service with NVIDIA cuVS. | Breakout session | 300 – Advanced | 49 min | [▶ Watch](https://www.youtube.com/watch?v=qg0IxXLSYCc) |
+| DAT321 | **SQL Server to Amazon RDS: lessons from Xero's 900 database migration**<br>How Xero moved 900 SQL Server databases to Amazon RDS with near-zero downtime. | Lightning talk | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=BoHZHfKvyPg) |
+| DAT401 | **Amazon Aurora HA and DR design patterns for global resilience**<br>High-availability and disaster-recovery design patterns for Amazon Aurora. | Breakout session | 400 – Expert | 49 min | [▶ Watch](https://www.youtube.com/watch?v=TXWqvuJzC-c) |
+| DAT403 | **Amazon Aurora DSQL: A developer's perspective**<br>Live-codes a sample app on Aurora DSQL, showing how it differs from PostgreSQL. | Code talk | 400 – Expert | 39 min | [▶ Watch](https://www.youtube.com/watch?v=Gg4fsHg77ZY) |
+| DAT404 | **AI agents for PostgreSQL replication and partitioning**<br>Using AI agents to tune PostgreSQL logical replication and partitioning. | Code talk | 400 – Expert | 62 min | [▶ Watch](https://www.youtube.com/watch?v=EkqUWl2JrHQ) |
+| DAT405 | **Deep dive into Amazon Aurora DSQL and its architecture**<br>Deep dive into Aurora DSQL's distributed architecture. | Breakout session | 400 – Expert | 43 min | [▶ Watch](https://www.youtube.com/watch?v=HB7_G-txM8c) |
+| DAT409 | **Building globally distributed applications with DynamoDB global tables**<br>Designing DynamoDB global tables apps that stay available through AZ and Region failures. | Breakout session | 400 – Expert | 56 min | [▶ Watch](https://www.youtube.com/watch?v=odjAzZro2QQ) |
+| DAT412 | **Migrate to Amazon DynamoDB with AI-powered schema design**<br>Using new AI-powered tools to design DynamoDB schemas when migrating. | Code talk | 400 – Expert | 48 min | [▶ Watch](https://www.youtube.com/watch?v=R9Z0weoP4OU) |
+| DAT414 | **An insider’s look into architecture choices for Amazon DynamoDB**<br>The architecture decisions behind DynamoDB's performance at scale. | Breakout session | 400 – Expert | 55 min | [▶ Watch](https://www.youtube.com/watch?v=7pwdytgGxN4) |
+| DAT418 | **Advanced data modeling with Amazon DynamoDB**<br>Advanced DynamoDB data-modeling techniques. | Breakout session | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=iTlZkbxq7FU) |
+| DAT419 | **Dive deep into Amazon DynamoDB**<br>Deep dive into what has changed under DynamoDB's unchanged API. | Breakout session | 400 – Expert | 59 min | [▶ Watch](https://www.youtube.com/watch?v=YncY3OkGPv8) |
+| DAT421 | **Reduce LLM inference cost with Amazon ElastiCache for Valkey**<br>Using ElastiCache for Valkey as a distributed KV cache to cut LLM inference cost. | Breakout session | 400 – Expert | 46 min | [▶ Watch](https://www.youtube.com/watch?v=uWkcIz2JTuE) |
+| DAT423 | **Optimize AI workloads with Amazon ElastiCache Serverless**<br>Caching patterns for AI apps with ElastiCache Serverless, including KV and semantic caching. | Breakout session | 400 – Expert | 44 min | [▶ Watch](https://www.youtube.com/watch?v=5j6-d07nBjg) |
+| DAT424 | **Advanced data modeling for Amazon ElastiCache**<br>Data modeling with Valkey data types in ElastiCache. | Breakout session | 400 – Expert | 51 min | [▶ Watch](https://www.youtube.com/watch?v=kPMIG4vH82k) |
+| DAT425 | **Deep dive into Amazon Aurora and its innovations**<br>Deep dive into Aurora's architecture and latest features. | Breakout session | 400 – Expert | 57 min | [▶ Watch](https://www.youtube.com/watch?v=OPBrzB30im0) |
+| DAT427 | **Better, faster, cheaper: How Valkey is revolutionizing caching**<br>New Valkey and ElastiCache features, including full-text and hybrid search. | Breakout session | 400 – Expert | 43 min | [▶ Watch](https://www.youtube.com/watch?v=jxmN7MwsPXY) |
+| DAT436 | **Code real-time multi-agent AI systems with Amazon ElastiCache**<br>Follow along building a real-time multi-agent trading platform coordinated through ElastiCache. | Code talk | 400 – Expert | 57 min | [▶ Watch](https://www.youtube.com/watch?v=LPH7_TWBK54) |
+| DAT439 | **Deep dive into Amazon DocumentDB and its innovations**<br>Deep dive into Amazon DocumentDB's serverless, compression and query features. | Breakout session | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=jcEpEahg4gY) |
+| DAT440 | **Red teaming Aurora and gen AI: offense, defense, response**<br>How AWS red teamers use AI to attack and harden Aurora and gen AI workloads. | Breakout session | 400 – Expert | 44 min | [▶ Watch](https://www.youtube.com/watch?v=EZu4PluwKaA) |
+| DAT441 | **DynamoDB: the database designed for trillion-scale vector search**<br>How DynamoDB was designed for vector search at trillion-vector scale. | Breakout session | 400 – Expert | 52 min | [▶ Watch](https://www.youtube.com/watch?v=tC-V_edgPu0) |
+| DAT446 | **Global transactions in Amazon Aurora DSQL**<br>Marc Brooker on the algorithms behind Aurora DSQL's global transactions. | Breakout session | 400 – Expert | 56 min | [▶ Watch](https://www.youtube.com/watch?v=miCuzKluJqE) |
+| DAT447 | **Build an agentic context layer with ontologies on Amazon Neptune**<br>Building an ontology-driven context layer for agents on Amazon Neptune. | Breakout session | 400 – Expert | 58 min | [▶ Watch](https://www.youtube.com/watch?v=M49lMYR-mjk) |
+| DAT448 | **Amazon DynamoDB: How to build a foundational service**<br>How DynamoDB is built to serve customers while underpinning other AWS services. | Breakout session | 400 – Expert | 55 min | [▶ Watch](https://www.youtube.com/watch?v=P5S9EPgzy94) |
+| DAT449 | **Build explainable agents with ontologies in Neptune & AWS Context**<br>Building explainable, consistent agents with ontologies in Neptune and AWS Context. | Breakout session | 400 – Expert | 38 min | [▶ Watch](https://www.youtube.com/watch?v=-dD-9kXs2dk) |
+| DAT450 | **Amazon Aurora architecture patterns for open table format analytics**<br>Patterns for connecting Aurora PostgreSQL with Apache Iceberg analytics. | Breakout session | 400 – Expert | 53 min | [▶ Watch](https://www.youtube.com/watch?v=S5FuCYcf3XI) |
+| DAT451 | **Netflix on Aurora PostgreSQL: Operating 40TB+ after fleet migration**<br>Why Netflix moved to Aurora PostgreSQL and how it runs 40TB+ today. | Breakout session | 400 – Expert | 50 min | [▶ Watch](https://www.youtube.com/watch?v=DnZq5LOL780) |
+| DAT452 | **Shard, scale & consistency with database cluster groups for Aurora**<br>Deep dive into Aurora database cluster groups for coordinated scale-out. | Breakout session | 400 – Expert | 44 min | [▶ Watch](https://www.youtube.com/watch?v=EH7wx-9Wdmc) |
+| DAT453 | **Flexibility redefined with Aurora PostgreSQL using data groups**<br>Aurora PostgreSQL data groups for moving logical databases between clusters. | Breakout session | 400 – Expert | 53 min | [▶ Watch](https://www.youtube.com/watch?v=r5OuZagqY_I) |

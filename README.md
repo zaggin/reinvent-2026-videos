@@ -1,16 +1,21 @@
 # AWS re:Invent 2026 session recordings — mapped to YouTube
 
-The AWS Events YouTube channel has published the re:Invent 2026 recordings, but there's no
-official playlist, and this year's video titles don't include the session code. This repo maps
-each recorded session to its video so you can find talks by code, track or level.
+Find the re:Invent 2026 session you care about, watch it, and go build it in your own AWS account.
+
+The AWS Events YouTube channel has published the recordings, but there's no official playlist,
+and this year's video titles don't include the session code. This repo maps each recorded
+session to its video, with a one-line note on what it covers or builds, its session type,
+level and speakers.
 
 **933 recordings** (850 with a session code) · last updated 2026-12-18
 
-- 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/)
+- 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, track, level or session type
+- 🛠️ **Want to build along?** Start with the [87 code talks](https://zaggin.github.io/reinvent-2026-videos/?type=Code+talk), where presenters write and run code live
 - 📄 **Spreadsheet:** [`sessions.csv`](sessions.csv) (GitHub shows it as a searchable table; or download it into Excel or Sheets)
 - 📚 **By track:** the table below
 
 Levels: 100 – Foundational: 94 · 200 – Intermediate: 306 · 300 – Advanced: 430 · 400 – Expert: 89 · 500 – Distinguished: 2 · Not tagged: 12
+Types: Breakout session: 531 · Lightning talk: 267 · Code talk: 87 · Mainstage: 32 · Chalk talk: 1
 
 ## Tracks
 
@@ -66,10 +71,16 @@ python3 scripts/fetch_videos.py
 python3 scripts/build.py
 ```
 
+Session type and speakers come from the re:Invent 2026 session catalog (AWS Events API, which
+needs a registered attendee's sign-in, so the catalog itself isn't stored here);
+[`scripts/match_catalog.py`](scripts/match_catalog.py) matches it to the videos. The one-line notes in
+[`data/summaries.json`](data/summaries.json) are written for this repo, not copied from AWS's abstracts.
+New videos picked up by the daily refresh appear without a note until one is added.
+
 ## Notes
 
 - Only sessions AWS recorded and published appear here. Workshops, chalk talks and builder
   sessions are usually not recorded.
 - Codes, levels and tracks come from the tags AWS put on each video. If a tag is wrong or missing,
-  the entry is too. Corrections are welcome as issues or pull requests.
+  the entry is too. Corrections and better notes are welcome as issues or pull requests.
 - This is a community index, not an official AWS resource. Videos and session content belong to AWS.
