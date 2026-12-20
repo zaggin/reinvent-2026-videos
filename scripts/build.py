@@ -4,6 +4,7 @@ import collections
 import csv
 import datetime
 import html
+import urllib.parse
 import json
 import os
 import re
@@ -74,6 +75,21 @@ def table(rows):
     return "\n".join(out)
 
 
+def short_service(name):
+    """'Amazon Elastic Kubernetes Service (Amazon EKS)' -> 'Amazon EKS'."""
+    m = re.search(r"\(([^)]+)\)$", name)
+    return m.group(1) if m else name
+
+
+def samples_url(services):
+    """GitHub repo search across AWS's sample-code orgs for the session's main service."""
+    if not services:
+        return ""
+    term = re.sub(r"^(Amazon|AWS)\s+", "", services[0])
+    q = urllib.parse.quote_plus(f"org:aws-samples org:awslabs {term}")
+    return f"https://github.com/search?q={q}&type=repositories"
+
+
 def load(name):
     path = os.path.join(ROOT, "data", name)
     return json.load(open(path)) if os.path.exists(path) else {}
@@ -90,6 +106,9 @@ def main():
         r["type"] = c.get("type", "")
         r["speakers"] = c.get("speakers", [])
         r["topics"] = c.get("topics", [])
+        r["interests"] = c.get("interests", [])
+        r["services"] = [short_service(x) for x in c.get("services", [])]
+        r["samples"] = samples_url(r["services"])
         r["summary"] = summaries.get(r["video_id"], "")
     names = track_names(rows)
     for r in rows:
@@ -100,11 +119,11 @@ def main():
     with open(os.path.join(ROOT, "sessions.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["code", "title", "summary", "type", "track", "level", "duration_min",
-                    "speakers", "topics", "published", "url"])
+                    "speakers", "topics", "interests", "services", "published", "url"])
         for r in rows:
             w.writerow([r["code"], r["title"], r["summary"], r["type"], r["track"], r["level"],
                         r["duration_min"], "; ".join(r["speakers"]), "; ".join(r["topics"]),
-                        r["published"], r["url"]])
+                        "; ".join(r["interests"]), "; ".join(r["services"]), r["published"], r["url"]])
 
     # Track pages
     tdir = os.path.join(ROOT, "tracks")
@@ -141,7 +160,8 @@ level and speakers.
 
 **{len(rows)} recordings** ({coded} with a session code) · last updated {today}
 
-- 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, track, level or session type
+- 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, AWS service, topic, track, level or session type
+- 🧩 **Recreate it:** sessions list the AWS services they use, with a link to matching sample code in AWS's `aws-samples` and `awslabs` GitHub orgs
 - 🛠️ **Want to build along?** Start with the [{code_talks} code talks](https://zaggin.github.io/reinvent-2026-videos/?type=Code+talk), where presenters write and run code live
 - 📄 **Spreadsheet:** [`sessions.csv`](sessions.csv) (GitHub shows it as a searchable table; or download it into Excel or Sheets)
 - 📚 **By track:** the table below
@@ -174,7 +194,7 @@ python3 scripts/fetch_videos.py
 python3 scripts/build.py
 ```
 
-Session type and speakers come from the re:Invent 2026 session catalog (AWS Events API, which
+Session type, speakers, topics and AWS services come from the re:Invent 2026 session catalog (AWS Events API, which
 needs a registered attendee's sign-in, so the catalog itself isn't stored here);
 [`scripts/match_catalog.py`](scripts/match_catalog.py) matches it to the videos. The one-line notes in
 [`data/summaries.json`](data/summaries.json) are written for this repo, not copied from AWS's abstracts.
@@ -193,7 +213,8 @@ New videos picked up by the daily refresh appear without a note until one is add
 
     # Search page (GitHub Pages serves /docs)
     data = [{k: r[k] for k in ("code", "title", "summary", "type", "track", "level", "duration_min", "url")}
-            | {"speakers": ", ".join(r["speakers"])} for r in rows]
+            | {"speakers": ", ".join(r["speakers"]), "services": r["services"],
+               "interests": r["interests"], "samples": r["samples"]} for r in rows]
     tpl = open(os.path.join(ROOT, "scripts", "index.template.html")).read()
     page = (tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
                .replace("__COUNT__", str(len(rows))).replace("__UPDATED__", html.escape(today)))

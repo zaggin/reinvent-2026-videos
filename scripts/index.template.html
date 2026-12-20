@@ -12,7 +12,10 @@
   main { max-width:1100px; margin:0 auto; padding:32px 20px 60px; }
   h1 { font-size:26px; margin:0 0 4px; }
   .sub { color:var(--muted); margin:0 0 20px; }
-  .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px; position:sticky; top:0; background:var(--bg); padding:10px 0; }
+  .controls { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:8px; margin-bottom:12px; position:sticky; top:0; background:var(--bg); padding:10px 0; z-index:1; }
+  .controls #q { grid-column:1 / -1; }
+  .controls select { min-width:0; width:100%; text-overflow:ellipsis; }
+  @media (max-width:600px) { .controls { grid-template-columns:repeat(2, minmax(0, 1fr)); position:static; } }
   input, select { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--fg); }
   input { flex:1 1 280px; }
   .count { color:var(--muted); font-size:13px; margin:4px 0 8px; }
@@ -24,6 +27,9 @@
   .sum { margin-top:3px; }
   .spk { color:var(--muted); font-size:13px; margin-top:2px; }
   .type { font-weight:600; }
+  .svcs { font-size:13px; color:var(--muted); margin-top:3px; }
+  .svc { font:inherit; font-size:12px; border:1px solid var(--line, #ccc); background:transparent; color:inherit; border-radius:6px; padding:0 6px; cursor:pointer; }
+  .svc:hover { background:var(--chip); }
   .track { display:inline-block; background:var(--chip); border-radius:6px; padding:1px 7px; font-size:12px; color:var(--muted); margin-top:3px; }
   a { color:var(--accent); text-decoration:none; }
   a:hover { text-decoration:underline; }
@@ -34,10 +40,12 @@
 <body>
 <main>
   <h1>AWS re:Invent 2026 session recordings</h1>
-  <p class="sub">__COUNT__ recordings from the AWS Events YouTube channel, each with a note on what it covers or builds. Pick <b>Code talk</b> to find sessions you can build along with. Updated __UPDATED__.</p>
+  <p class="sub">__COUNT__ recordings from the AWS Events YouTube channel, each with a note on what it covers or builds. Filter by the AWS service you want to use, pick <b>Code talk</b> for sessions that build live, and follow <i>find sample code</i> to recreate it in your own account. Updated __UPDATED__.</p>
   <div class="controls">
-    <input id="q" type="search" placeholder="Search titles, notes, speakers or codes (e.g. AgentCore, EKS, SEC301)" autofocus>
+    <input id="q" type="search" placeholder="Search titles, notes, services, speakers or codes (e.g. AgentCore, EKS, SEC301)" autofocus>
     <select id="type"><option value="">All session types</option></select>
+    <select id="svc"><option value="">All AWS services</option></select>
+    <select id="topic"><option value="">All topics</option></select>
     <select id="track"><option value="">All tracks</option></select>
     <select id="level"><option value="">All levels</option></select>
   </div>
@@ -54,30 +62,40 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function fill(sel, values) { [...new Set(values)].filter(Boolean).sort().forEach(v => sel.add(new Option(v, v))); }
 fill($('type'), DATA.map(d => d.type));
+fill($('svc'), DATA.flatMap(d => d.services));
+fill($('topic'), DATA.flatMap(d => d.interests));
 fill($('track'), DATA.map(d => d.track));
 fill($('level'), DATA.map(d => d.level));
-const KEYS = ['q','type','track','level'];
+const KEYS = ['q','type','svc','topic','track','level'];
 const params = new URLSearchParams(location.search);
 KEYS.forEach(k => { if (params.get(k)) $(k).value = params.get(k); });
 function render() {
-  const q = $('q').value.trim().toLowerCase(), ty = $('type').value, t = $('track').value, l = $('level').value;
-  const words = q.split(/\s+/).filter(Boolean);
-  const rows = DATA.filter(d => (!ty || d.type === ty) && (!t || d.track === t) && (!l || d.level === l) &&
-    words.every(w => [d.code, d.title, d.summary, d.speakers].join(' ').toLowerCase().includes(w)));
+  const v = Object.fromEntries(KEYS.map(k => [k, $(k).value.trim()]));
+  const words = v.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = DATA.filter(d => (!v.type || d.type === v.type) && (!v.track || d.track === v.track) &&
+    (!v.level || d.level === v.level) && (!v.svc || d.services.includes(v.svc)) &&
+    (!v.topic || d.interests.includes(v.topic)) &&
+    words.every(w => [d.code, d.title, d.summary, d.speakers, d.services.join(' ')].join(' ').toLowerCase().includes(w)));
   $('count').textContent = rows.length + ' of ' + DATA.length + ' sessions';
   $('rows').innerHTML = rows.map(d => `<tr>
     <td class="code">${esc(d.code || '—')}</td>
     <td><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title)}</a>
       ${d.summary ? `<div class="sum">${esc(d.summary)}</div>` : ''}
       ${d.speakers ? `<div class="spk">${esc(d.speakers)}</div>` : ''}
+      ${d.services.length ? `<div class="svcs">Built with: ${d.services.map(s => `<button class="svc" data-svc="${esc(s)}">${esc(s)}</button>`).join(' ')}
+        · <a href="${esc(d.samples)}" target="_blank" rel="noopener">find sample code ↗</a></div>` : ''}
       <span class="track">${esc(d.track)}</span>${d.type ? ` <span class="track type">${esc(d.type)}</span>` : ''}</td>
     <td class="lvl num">${esc(d.level || '—')}</td>
     <td class="len num">${d.duration_min} min</td></tr>`).join('');
   const p = new URLSearchParams();
-  if (q) p.set('q', $('q').value.trim()); if (ty) p.set('type', ty); if (t) p.set('track', t); if (l) p.set('level', l);
+  KEYS.forEach(k => { if (v[k]) p.set(k, v[k]); });
   history.replaceState(null, '', p.toString() ? '?' + p : location.pathname);
 }
 KEYS.forEach(k => $(k).addEventListener('input', render));
+$('rows').addEventListener('click', e => {
+  const b = e.target.closest('button.svc'); if (!b) return;
+  $('svc').value = b.dataset.svc; render(); window.scrollTo({top: 0, behavior: 'smooth'});
+});
 render();
 </script>
 </body>

@@ -4,7 +4,8 @@
 The catalog is the ListSessions output of the AWS Events API, which needs a
 registered attendee's sign-in, so it is not stored in this repo. Pass the path
 to your own download. This writes data/catalog_matches.json with, per video:
-the catalog session code, session type, speaker names and topics. It never
+the catalog session code, session type, speaker names, topics, areas of
+interest and AWS services used. It never
 copies the catalog's abstracts.
 
 Usage: python3 scripts/match_catalog.py path/to/reinvent2026-sessions.json
@@ -25,6 +26,10 @@ def base(code):
 def norm(title):
     t = re.sub(r"\(sponsored by [^)]*\)", "", title.lower())
     return re.sub(r"[^a-z0-9]", "", t)
+
+
+def names(items):
+    return [x.get("name", "") if isinstance(x, dict) else str(x) for x in items or []]
 
 
 def main():
@@ -54,7 +59,9 @@ def main():
                 "catalog_code": s.get("abbreviation", ""),
                 "type": s.get("type", ""),
                 "speakers": [p["name"] for p in s.get("speakers", []) if p.get("name")],
-                "topics": s.get("topics", []),
+                "topics": names(s.get("topics")),
+                "interests": names(s.get("areasOfInterest")),
+                "services": names(s.get("services")),
                 "match": method,
             }
     with open(os.path.join(ROOT, "data", "catalog_matches.json"), "w") as f:

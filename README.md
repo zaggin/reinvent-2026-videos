@@ -7,9 +7,10 @@ and this year's video titles don't include the session code. This repo maps each
 session to its video, with a one-line note on what it covers or builds, its session type,
 level and speakers.
 
-**933 recordings** (850 with a session code) · last updated 2026-12-18
+**933 recordings** (850 with a session code) · last updated 2026-12-20
 
-- 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, track, level or session type
+- 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, AWS service, topic, track, level or session type
+- 🧩 **Recreate it:** sessions list the AWS services they use, with a link to matching sample code in AWS's `aws-samples` and `awslabs` GitHub orgs
 - 🛠️ **Want to build along?** Start with the [87 code talks](https://zaggin.github.io/reinvent-2026-videos/?type=Code+talk), where presenters write and run code live
 - 📄 **Spreadsheet:** [`sessions.csv`](sessions.csv) (GitHub shows it as a searchable table; or download it into Excel or Sheets)
 - 📚 **By track:** the table below
@@ -71,7 +72,7 @@ python3 scripts/fetch_videos.py
 python3 scripts/build.py
 ```
 
-Session type and speakers come from the re:Invent 2026 session catalog (AWS Events API, which
+Session type, speakers, topics and AWS services come from the re:Invent 2026 session catalog (AWS Events API, which
 needs a registered attendee's sign-in, so the catalog itself isn't stored here);
 [`scripts/match_catalog.py`](scripts/match_catalog.py) matches it to the videos. The one-line notes in
 [`data/summaries.json`](data/summaries.json) are written for this repo, not copied from AWS's abstracts.
