@@ -14924,6 +14924,27 @@
   ]
  },
  {
+  "code": "SEC378",
+  "title": "Your agent wants a bigger job: The next era of agents at work (sponsored by OpenAI)",
+  "level": "300 – Advanced",
+  "video_id": "UhmRf-X9gWk",
+  "url": "https://www.youtube.com/watch?v=UhmRf-X9gWk",
+  "published": "2026-12-22",
+  "duration_min": 46,
+  "tags": [
+   "amazon bedrock",
+   "artificial intelligence",
+   "chris dickens",
+   "developer / engineer",
+   "developer tools",
+   "evan weiss",
+   "generative ai",
+   "innovation & transformation",
+   "madhav thattai",
+   "solution / systems architect"
+  ]
+ },
+ {
   "code": "SEC379",
   "title": "From containers to containment: trust the boundary, not the agent (sponsored by Docker)",
   "level": "300 – Advanced",

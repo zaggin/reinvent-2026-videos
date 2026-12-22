@@ -7,7 +7,7 @@ and this year's video titles don't include the session code. This repo maps each
 session to its video, with a one-line note on what it covers or builds, its session type,
 level and speakers.
 
-**933 recordings** (850 with a session code) · last updated 2026-12-20
+**934 recordings** (851 with a session code) · last updated 2026-12-22
 
 - 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, AWS service, topic, track, level or session type
 - 🧩 **Recreate it:** sessions list the AWS services they use, with a link to matching sample code in AWS's `aws-samples` and `awslabs` GitHub orgs
@@ -15,7 +15,7 @@ level and speakers.
 - 📄 **Spreadsheet:** [`sessions.csv`](sessions.csv) (GitHub shows it as a searchable table; or download it into Excel or Sheets)
 - 📚 **By track:** the table below
 
-Levels: 100 – Foundational: 94 · 200 – Intermediate: 306 · 300 – Advanced: 430 · 400 – Expert: 89 · 500 – Distinguished: 2 · Not tagged: 12
+Levels: 100 – Foundational: 94 · 200 – Intermediate: 306 · 300 – Advanced: 431 · 400 – Expert: 89 · 500 – Distinguished: 2 · Not tagged: 12
 Types: Breakout session: 531 · Lightning talk: 267 · Code talk: 87 · Mainstage: 32 · Chalk talk: 1
 
 ## Tracks
@@ -45,7 +45,7 @@ Types: Breakout session: 531 · Lightning talk: 267 · Code talk: 87 · Mainstag
 | [Networking & Content Delivery](tracks/NET.md) | NET | 28 |
 | [Open Source](tracks/OPN.md) | OPN | 12 |
 | [Partners](tracks/PEX.md) | PEX | 23 |
-| [Security, Identity & Compliance](tracks/SEC.md) | SEC | 89 |
+| [Security, Identity & Compliance](tracks/SEC.md) | SEC | 90 |
 | [Serverless](tracks/SVS.md) | SVS | 15 |
 | [Startups](tracks/SUP.md) | SUP | 31 |
 | [Storage](tracks/STG.md) | STG | 29 |

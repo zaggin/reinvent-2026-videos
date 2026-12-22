@@ -2,7 +2,7 @@
 
 [← All tracks](../README.md)
 
-89 recorded sessions.
+90 recorded sessions.
 
 | Code | Session | Type | Level | Length | Video |
 |---|---|---|---|---|---|
@@ -73,6 +73,7 @@
 | SEC373 | **AWS and Nu: Building scalable architecture using IAM Account access manager**<br>Nu uses IAM account access manager to scale workforce access across accounts and countries. | Breakout session | 300 – Advanced | 39 min | [▶ Watch](https://www.youtube.com/watch?v=zaN18gqgkm0) |
 | SEC374 | **How Moeve turned natural language into enforced governance controls**<br>Moeve's Bedrock assistant turns GDPR and NIS2 requirements into enforced controls. | Breakout session | 300 – Advanced | 44 min | [▶ Watch](https://www.youtube.com/watch?v=nxMVa4fQtsg) |
 | SEC377 | **Protect EKS and ECS workloads without chasing pod IPs**<br>Network Firewall rules based on container attributes instead of pod IPs. | Lightning talk | 300 – Advanced | 19 min | [▶ Watch](https://www.youtube.com/watch?v=C-VjzA46C8M) |
+| SEC378 | **Your agent wants a bigger job: The next era of agents at work (sponsored by OpenAI)** | — | 300 – Advanced | 46 min | [▶ Watch](https://www.youtube.com/watch?v=UhmRf-X9gWk) |
 | SEC379 | **From containers to containment: trust the boundary, not the agent (sponsored by Docker)**<br>Docker on containing coding agents with container boundaries. | Lightning talk | 300 – Advanced | 22 min | [▶ Watch](https://www.youtube.com/watch?v=zp9lMBUEyyM) |
 | SEC380 | **Threat research: how attackers use AI to persist and how to evict them (sponsored by TrendAI™)**<br>TrendAI research on how attackers persist through agents, MCP servers and vector stores. | Breakout session | 300 – Advanced | 35 min | [▶ Watch](https://www.youtube.com/watch?v=zzmKki50qHc) |
 | SEC382 | **Mitigating prompt injection with structured outputs in Amazon Bedrock**<br>Uses Bedrock structured outputs to constrain model output and blunt prompt injection. | Code talk | 300 – Advanced | 36 min | [▶ Watch](https://www.youtube.com/watch?v=jz_99PUTwPU) |
