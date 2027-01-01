@@ -7,7 +7,7 @@ and this year's video titles don't include the session code. This repo maps each
 session to its video, with a one-line note on what it covers or builds, its session type,
 level and speakers.
 
-**934 recordings** (851 with a session code) · last updated 2026-12-31
+**934 recordings** (851 with a session code) · last updated 2027-01-01
 
 - 🔎 **Search and filter:** [the searchable page](https://zaggin.github.io/reinvent-2026-videos/) — by keyword, AWS service, topic, track, level or session type
 - 🧩 **Recreate it:** sessions list the AWS services they use, with a link to matching sample code in AWS's `aws-samples` and `awslabs` GitHub orgs
